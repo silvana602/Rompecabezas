@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rompecabezas de San Valentín</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <p class="eyebrow">14 de febrero · San Valentín</p>
+        <h1>Rompecabezas con tu foto</h1>
+        <p class="subtitle">
+          Arrastra las piezas hasta que encajen y descubre la imagen final. Cada visita carga una
+          foto aleatoria para sorprender a quien reciba el enlace.
+        </p>
+      </header>
+
+      <section class="controls" aria-label="Controles del rompecabezas">
+        <label class="upload">
+          <input id="imageUpload" type="file" accept="image/*" />
+          <span>Subir mi foto</span>
+        </label>
+        <button id="resetPuzzle" class="ghost">Nueva foto aleatoria</button>
+        <div class="stats" aria-live="polite">
+          <span id="progressText">0/16 piezas correctas</span>
+        </div>
+      </section>
+
+      <main class="game">
+        <section class="board" aria-label="Tablero del rompecabezas">
+          <div id="boardGrid" class="board-grid"></div>
+          <div class="board-hint">
+            <p>Tip: suelta la pieza en el lugar correcto para fijarla.</p>
+          </div>
+        </section>
+
+        <section class="tray" aria-label="Piezas disponibles">
+          <h2>Piezas</h2>
+          <div id="piecesTray" class="pieces-tray"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Hecho con amor para un 14 de febrero inolvidable.</p>
+      </footer>
+    </div>
+
+    <div id="successOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="overlay-card">
+        <p class="overlay-eyebrow">¡Rompecabezas completado!</p>
+        <h2>Feliz 14 de febrero</h2>
+        <p>
+          Gracias por armar este rompecabezas. Que este día esté lleno de amor, dulzura y
+          momentos hermosos a tu lado. ❤️
+        </p>
+        <button id="playAgain">Jugar de nuevo</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
