@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rompecabezas de San Valentín</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="app">
+        <header class="hero">
+            <h1>Arma este rompecabezas Mi Amor</h1>
+            <p class="subtitle">
+                Arrastra las piezas hasta que encajen y descubre la imagen final. Te recomiendo que tu navegador tenga un zoom del 80% para una mayor visualización y más comodidad.
+            </p>
+        </header>
+
+        <section class="controls" aria-label="Controles del rompecabezas">
+            <div class="stats" aria-live="polite">
+                <span id="progressText">0/16 piezas correctas</span>
+            </div>
+        </section>
+
+        <main class="game">
+            <section class="board" aria-label="Tablero del rompecabezas">
+                <div id="boardGrid" class="board-grid"></div>
+                <div class="board-hint">
+                    <p>Tip: suelta la pieza en el lugar correcto para fijarla.</p>
+                </div>
+            </section>
+
+            <section class="tray" aria-label="Piezas disponibles">
+                <h2>Piezas</h2>
+                <section class="controls" aria-label="Controles del rompecabezas">
+                    <label class="upload">
+                        <input id="imageUpload" type="file" accept="image/*" />
+                        <span>Subir mi foto</span>
+                    </label>
+                    <button id="resetPuzzle" class="ghost">Nueva foto aleatoria</button>
+                </section>
+                <div id="piecesTray" class="pieces-tray"></div>
+            </section>
+        </main>
+    </div>
+
+    <div id="successOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="overlay-card">
+            <p class="overlay-eyebrow">¡Rompecabezas completado!</p>
+            <h2>Felíz 14 de febrero</h2>
+            <p>
+                Gracias por armar este rompecabezas mi amor. Que este día esté lleno de amor, dulzura y
+                momentos hermosos a tu lado. Te quiero mucho mi vida ❤️
+            </p>
+            <button id="playAgain">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
